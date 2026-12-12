@@ -16,15 +16,14 @@ This repository contains a Cisco Packet Tracer lab simulating a segmented small 
 📊 IP Addressing & VLAN Plan
 
 
-Department	VLAN ID	Subnet	Router Sub-Interface (Gateway)	Switch Port
-HR
-	VLAN 10	192.168.10.0/24	Gi0/0.10 (192.168.10.1)	Fa0/1
-IT
-	VLAN 20	192.168.20.0/24	Gi0/0.20 (192.168.20.1)	Fa0/2
-Sales
-	VLAN 30	192.168.30.0/24	Gi0/0.30 (192.168.30.1)	Fa0/3
-ISP / WAN
-	N/A	203.0.113.0/30	Gi0/1 (203.0.113.1)	External Server (203.0.113.2)
+| Department | VLAN ID | Subnet | Router Sub-Interface (Gateway) | Switch Port |
+| :--- | :--- | :--- | :--- | :--- |
+| **HR** | VLAN 10 | `192.168.10.0/24` | `Gi0/0.10` (`192.168.10.1`) | `Fa0/1` |
+| **IT** | VLAN 20 | `192.168.20.0/24` | `Gi0/0.20` (`192.168.20.1`) | `Fa0/2` |
+| **Sales** | VLAN 30 | `192.168.30.0/24` | `Gi0/0.30` (`192.168.30.1`) | `Fa0/3` |
+| **ISP / WAN** | N/A | `203.0.113.0/30` | `Gi0/1` (`203.0.113.1`) | External Server (`203.0.113.2`) |
+
+
 
 
 🏗️ Topology & Hardware Specifications
